@@ -1,0 +1,56 @@
+#parent{
+    color: white;
+    background-color: black;
+    border: 2px solid red;
+    height: 70px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px;
+    margin: 0px;
+    border: none;
+}
+.child1{
+    border: 1px solid green;
+    height: 60px;
+    width: 30%;
+    border: none;
+}
+.child2{
+    border: 1px solid green;
+    height: 60px;
+    width: 50%;
+    display: flex;
+    justify-content: space-evenly;
+    border: none;
+    cursor: pointer;
+
+}
+
+#parent2{
+    border: 2px solid red;
+    height: 500px;
+    width: 100%;
+background-image: url("https://freerangestock.com/sample/56136/sunset-over-lake-with-clouds.jpg");
+background-repeat: no-repeat;
+background-size: 100% 100%;
+display: flex;
+justify-content: center;
+align-items: center;
+border: none;
+}
+
+button{
+    background-color: orange;
+    cursor: pointer;
+    padding: 1px;
+    margin: 1px;
+}
+.highlight {
+    color: red;  
+    text-shadow: 12px;  
+}
+.orange{
+    color: oklab(62.793% 0.22489 0.1258);
+}
